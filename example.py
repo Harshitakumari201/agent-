@@ -26,7 +26,7 @@ def primes_up_to(limit: int) -> list[int]:
 
 
 def main() -> None:
-    limit = 50
+    limit = 586
     primes = primes_up_to(limit)
     print(f"Prime numbers up to {limit}:")
     print(", ".join(str(prime) for prime in primes))
